@@ -1,0 +1,196 @@
+{
+  "main": {
+    "id": "6b03f6b8f4210e16",
+    "type": "split",
+    "children": [
+      {
+        "id": "35576820dea2601e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1f6807dcafdd9b08",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Vault/Needs_Action/NEWS_20260309_001302_78e13c0c1793.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "NEWS_20260309_001302_78e13c0c1793"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8aeabb70b7de06fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "388caa0119fee559",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "117eb09bd29a7929",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "446d315203562e01",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "61d0ee77a91608aa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a78b6ec1e8437c72",
+    "type": "split",
+    "children": [
+      {
+        "id": "4e28aac3fb1c255f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d698b943b517ddd7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "0d5cbeff5c9c93c5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "889f092af883d1bb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cc8e7dec94f35407",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7b7ec60c3ab4fa9e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "1f6807dcafdd9b08",
+  "lastOpenFiles": [
+    "Vault/Needs_Action/INSTA_20260308_231828_086bb83c2d1a.md",
+    "Vault/Needs_Action/NEWS_20260308_231847_086bb83c2d1a.md",
+    "Vault/Logs/2026-03-09.json",
+    "Vault/Needs_Action/NEWS_20260309_001302_78e13c0c1793.md",
+    "Watchers/linkedin_post.py",
+    "Vault/Pending_Approval",
+    "Vault/Needs_Action/LINKEDIN_20260308_231812_086bb83c2d1a.md",
+    "Watchers/__pycache__/email_mcp_server.cpython-313.pyc",
+    "Watchers/__pycache__/email_drafts.cpython-313.pyc",
+    "Watchers/email_mcp_server.py"
+  ]
+}
